@@ -2,10 +2,7 @@
 set -x 
 
 export WANDB_BASE_URL=https://api.bandw.top
-export WANDB_API_KEY="d326842cab9a5829acb3a8ac4dd27df9ce54aed4"
 
-
-workdir=/media/cheliu/cl_code/Entropy
 rewardtype=${rewardtype:-"dapo"}
 nothink=${nothink:-"False"}
 lr=${lr:-"1e-6"}

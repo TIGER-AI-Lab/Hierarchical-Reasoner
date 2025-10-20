@@ -1,4 +1,5 @@
-workdir=/media/cheliu/cl_code/hicra_release
+export WANDB_API_KEY=""
+export workdir=/path/to/repo
 export filter=True # dynamic filtering from DAPO/Selective Sample Replay
 export temp=1.0
 export rewardtype=dapo

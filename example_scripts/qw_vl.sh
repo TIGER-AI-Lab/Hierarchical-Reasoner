@@ -1,4 +1,5 @@
-workdir=/media/cheliu/cl_code/hicra_release
+export WANDB_API_KEY=""
+export workdir=/path/to/repo
 export filter=False # dynamic filtering from DAPO/Selective Sample Replay
 export temp=1.0
 export rewardtype=custom
@@ -17,4 +18,4 @@ export lr=5e-7
 export cliphigh=0.2
 export MODEL_PATH=/vlm_model/qwen25_vl_instruct
 export tagname=debug
-bash ${workdir}/recipe/dapo/multinode_rl.sh
+bash ${workdir}/recipe/dapo/multinode_vl.sh

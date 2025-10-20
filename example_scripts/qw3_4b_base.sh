@@ -1,3 +1,4 @@
+export WANDB_API_KEY=""
 export workdir=/path/to/repo
 export trainfile=
 export valfile=

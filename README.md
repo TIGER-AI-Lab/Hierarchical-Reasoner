@@ -19,7 +19,9 @@ In this work, we reveal that these are not random quirks. They are the hallmarks
 </p>
 
 # Installation
-A environment config is provided here.
+We follow the installation of [VeRL](https://github.com/volcengine/verl) and use `transformers==4.52.4`.
+
+A detailed environment config is provided [here](requirements.txt) (requirements.txt).
 
 # Training
 We provide bash scripts in `example_scripts`.
@@ -27,6 +29,7 @@ They support multinode training on LLama-3, Qwen2.5-Base, Qwen3-Base, Qwen3-Inst
 
 Set the following:
 ```
+export WANDB_API_KEY=""
 export workdir=/path/to/this/repo
 export trainfile=/download/from/hf
 export valfile=/download/from/hf
@@ -35,6 +38,7 @@ export RANK=/rank/index/of/the/current/node
 ```
 
 # Datasets
+Download the train and dev set from the huggingface
 - For VL experiments: JasperHaozhe/HICRA_RLDATA_VL_ViRL7B
 - For Math experiments: JasperHaozhe/HICRA_RLDATA_Math
 
