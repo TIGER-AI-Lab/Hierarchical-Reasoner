@@ -1,0 +1,22 @@
+export workdir=/path/to/repo
+export trainfile=
+export valfile=
+export WORLD_SIZE= 
+export RANK=
+export filter=False # dynamic filtering from DAPO/Selective Sample Replay
+export temp=1.0
+export rewardtype=dapo
+export lossmode=vanilla
+export nsample=8
+export basemodelname=math
+export ppo_micro=2
+export maxlen=30000
+export entropy_coeff=0.0 # 0.005 if use entropy_regularization
+export rbsz=128
+export tbsz=32
+export zero=False
+export adv=grpo # grpo/hicra
+export lr=5e-7
+export MODEL_PATH=/vlm_model/Qwen3-4B-Base
+export tagname=debug
+bash ${workdir}/recipe/dapo/multinode_rl.sh

@@ -18,11 +18,25 @@ In this work, we reveal that these are not random quirks. They are the hallmarks
 <img src="images/teaser.png" width=100%/>
 </p>
 
-## 🚀 Release Plan
+# Installation
+A environment config is provided here.
 
-We will release the training recipe on top of VeRL and all models.
+# Training
+We provide bash scripts in `example_scripts`.
+They support multinode training on LLama-3, Qwen2.5-Base, Qwen3-Base, Qwen3-Instruct, MiMO-VL-Instruct, Qwen2.5-VL-Instruct.
 
-Stay tuned for updates\!
+Set the following:
+```
+export workdir=/path/to/this/repo
+export trainfile=/download/from/hf
+export valfile=/download/from/hf
+export WORLD_SIZE=/how/many/nodes
+export RANK=/rank/index/of/the/current/node
+```
+
+# Datasets
+- For VL experiments: JasperHaozhe/HICRA_RLDATA_VL_ViRL7B
+- For Math experiments: JasperHaozhe/HICRA_RLDATA_Math
 
 
 ## 🍊 Citation
