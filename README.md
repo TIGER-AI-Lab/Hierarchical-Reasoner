@@ -2,9 +2,20 @@
 
 # Emergent Hierarchical Reasoning in LLMs through Reinforcement Learning
 
-[Haozhe Wang$^{♠,♥,♦}$](https://haozheh3.github.io), Qixin Xu$^{♥,♦}$, Che Liu$^{♤}$, Junhong Wu$^{♡}$, [$^\dagger$Fangzhen Lin$^{♠}$](https://cse.hkust.edu.hk/~flin/), [$^\dagger$Wenhu Chen$^{♥}$](https://wenhuchen.github.io/)
+[Haozhe Wang<sup>♠,♥,♦</sup>](https://haozheh3.github.io), 
+Qixin Xu<sup>♥,♦</sup>, 
+Che Liu<sup>♤</sup>, 
+Junhong Wu<sup>♡</sup>, 
+[<sup>†</sup>Fangzhen Lin<sup>♠</sup>](https://cse.hkust.edu.hk/~flin/), 
+[<sup>†</sup>Wenhu Chen<sup>♥</sup>](https://wenhuchen.github.io/)
 
-*The Hong Kong University of Science and Technology$^{♠}$, University of Waterloo$^{♥}$, M-A-P$^{♦}$, Tsinghua University$^{♣}$, Imperial College London$^{♤}$, UCAS$^{♡}$*
+HKUST<sup>♠</sup>, 
+University of Waterloo<sup>♥</sup>, 
+M‑A‑P<sup>♦</sup>, 
+Tsinghua University<sup>♣</sup>, 
+Imperial College London<sup>♤</sup>, 
+UCAS<sup>♡</sup>*
+
 
 [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2509.03646) [![Hugging Face Collection](https://img.shields.io/badge/Models-fcd022?style=for-the-badge&logo=huggingface&logoColor=000)](https://huggingface.co/collections/TIGER-Lab/hierarchical-reasoner-68c183451eadc248ee43ff59)
 
