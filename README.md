@@ -1,6 +1,6 @@
 
 
-# Emergent Hierarchical Reasoning in LLMs through Reinforcement Learning
+# Emergent Hierarchical Reasoning in LLMs through Reinforcement Learning [ICLR26]
 
 [Haozhe Wang<sup>♠,♥,♦</sup>](https://haozheh3.github.io), 
 Qixin Xu<sup>♥,♦</sup>, 
